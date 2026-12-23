@@ -57,7 +57,7 @@
     "@konsumation/openapi": "^2.4.6",
     "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/exec": "^8.0.1",
-    "@semantic-release/github": "^13.0.0",
+    "@semantic-release/github": "^13.0.2",
     "@semantic-release/release-notes-generator": "^15.0.1",
     "ava": "^8.6.0",
     "ava-openapi": "^1.4.18",
